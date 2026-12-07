@@ -16,10 +16,10 @@
 </p>
 
 <p align="center">
-<a href="#">
-<img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+  <a href="https://kumarshrey.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
+</p>
   <a href="https://www.linkedin.com/in/kumarshrey05/">
     <img src="https://img.shields.io/badge/LinkedIn-1e1b4b?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
