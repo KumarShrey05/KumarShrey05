@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://kumarshrey.vercel.app/">
-    <strong>Visit my portfolio ↗</strong>
+    <img src="assets/portfolio-button.svg" width="156" alt="Portfolio" />
   </a>
 </p>
 
@@ -46,9 +46,7 @@
 </div>
 
 <p align="center">
-  <a href="https://kumarshrey.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="Portfolio" />
-  </a>
+Redesign GitHub profile with animated SVGs
   <a href="https://www.linkedin.com/in/kumarshrey05/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
   </a>
