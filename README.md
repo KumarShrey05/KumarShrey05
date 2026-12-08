@@ -45,18 +45,23 @@
   </a>
 </div>
 
+
 <p align="center">
-Redesign GitHub profile with animated SVGs
+  
   <a href="https://www.linkedin.com/in/kumarshrey05/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" />
   </a>
+  
   <a href="https://github.com/KumarShrey05">
     <img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" />
   </a>
+  
   <a href="https://leetcode.com/u/KumarShrey05/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" height="28" alt="LeetCode" />
   </a>
+  
   <a href="mailto:kumarshrey14477@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" />
   </a>
+  
 </p>
